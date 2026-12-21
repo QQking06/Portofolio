@@ -4,16 +4,19 @@
 
 Mahasiswa S1 Pendidikan Teknik Informatika dan Komputer (PTIK), Universitas Negeri Semarang. Saat ini menjadi asisten riset dan pengembang perangkat lunak di UEESRG UNNES serta Ketua Divisi Software di Electrical Science Club UNNES.
 
-**Teknologi:** React · TypeScript · Java (Spring Boot) · PHP (Laravel) · Node.js (Express) · Kotlin (Android) · Python · REST API · Git
+**Teknologi:** React · TypeScript · Java (Spring Boot) · PHP (Laravel) · Node.js (Express) · Kotlin (Android) · Python (Django) · REST API · Git
+
+**Alat:** VS Code · IntelliJ IDEA · Android Studio · Figma
 
 ---
 
 ## Lapak Tani
 
-**React · TypeScript · Capacitor (Android)** · [Lihat kode](https://github.com/QQking06/lapaktani-app)
+**React · TypeScript · Express · Prisma · Capacitor (Android)** · [Lihat kode aplikasi](https://github.com/QQking06/lapaktani-app)
 
 Marketplace berbasis aplikasi mobile untuk membantu Kelompok Tani Sejonggol, Desa Piyanggang, menjual produk hortikultura dan organik secara online.
 
+- Peran saya: full-stack developer, dari antarmuka, REST API, sampai aplikasi Android
 - Pembeli: katalog produk, favorit, keranjang, dan checkout
 - Penjual: pendaftaran dan dashboard penjual
 - Dikembangkan dalam program pengabdian masyarakat DPA UNNES 2026
@@ -104,6 +107,13 @@ Klasifikasi penumpang Titanic yang prosesnya berjalan otomatis, dari persiapan d
 
 - [Persiapan data](https://github.com/QQking06/Eksperimen_SML_La-Tangke-Siwalifu): pembersihan dan pengolahan data
 - [Pelatihan model](https://github.com/QQking06/Workflow-CI): Random Forest dengan akurasi 0,80 pada data uji
+
+---
+
+## REST API
+
+- [Bookshelf API](https://github.com/QQking06/bookshelf-api): pengelolaan koleksi buku dengan Node.js dan Hapi
+- [OpenShop API](https://github.com/QQking06/openshop-api): pengelolaan produk dengan Python, Django, dan Django REST Framework
 
 ---
 
